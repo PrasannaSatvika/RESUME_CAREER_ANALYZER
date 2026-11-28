@@ -65,7 +65,6 @@ SVM is the selected model based on the evaluated accuracy.
 - `data/` - Dataset and model evaluation results
 - `models/` - Trained machine learning models
 - `assets/` - Application assets
-- `pages/` - Additional application pages
 
 ### Note
 This application provides career guidance based on resume content. Predictions and recommendations are informational and are not guarantees of employment.
