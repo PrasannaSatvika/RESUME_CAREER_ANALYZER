@@ -68,3 +68,4 @@ SVM is the selected model based on the evaluated accuracy.
 
 ### Note
 This application provides career guidance based on resume content. Predictions and recommendations are informational and are not guarantees of employment.
+
