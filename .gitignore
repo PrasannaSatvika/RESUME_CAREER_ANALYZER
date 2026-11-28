@@ -17,3 +17,6 @@ app_before*.py
 # Generated files
 .pytest_cache/
 
+
+# Local project reference screenshots
+project_screenshots/

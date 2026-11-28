@@ -253,7 +253,7 @@ def create_report():
   ) or "Not available"
 
   model_accuracy = "Not available"
-  comparison_path = Path("results/model_comparison.csv")
+  comparison_path = Path("data/results/model_comparison.csv")
 
   if comparison_path.exists():
     try:
@@ -2618,7 +2618,7 @@ elif page == "Model Comparison":
       "to classify career domains."
   )
 
-  results_dir = Path("results")
+  results_dir = Path("data/results")
   comparison_path = results_dir / "model_comparison.csv"
   summary_path = results_dir / "training_summary.json"
 
@@ -2850,5 +2850,6 @@ if page != "Dashboard":
       '<div class="footer">✨ Dream Big • Learn More • Achieve More</div>',
       unsafe_allow_html=True,
   )
+
 
 
