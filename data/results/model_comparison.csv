@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-Score,Weighted F1-Score
+Support Vector Machine,0.9571,0.9632,0.9679,0.9638,0.9573
+Logistic Regression,0.9099,0.9226,0.9224,0.9187,0.91
+Random Forest,0.8712,0.9056,0.8764,0.8754,0.8681
+Decision Tree,0.6695,0.7431,0.673,0.6753,0.6742

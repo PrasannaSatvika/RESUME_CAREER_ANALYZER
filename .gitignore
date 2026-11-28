@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and user data
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+
+# Backup files
+app_backup*.py
+app_before*.py
+*.bak
+*.before*
+
+# Generated files
+.pytest_cache/
+

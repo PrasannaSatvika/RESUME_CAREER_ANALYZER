@@ -1,0 +1,10 @@
+{
+    "best_model": "Support Vector Machine",
+    "target_column": "Field",
+    "career_domains": 28,
+    "total_records": 1161,
+    "training_records": 928,
+    "testing_records": 233,
+    "evaluation_method": "80/20 stratified train-test split",
+    "random_state": 42
+}

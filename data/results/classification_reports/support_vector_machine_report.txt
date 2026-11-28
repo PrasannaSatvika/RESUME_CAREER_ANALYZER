@@ -1,0 +1,34 @@
+                                       precision    recall  f1-score   support
+
+            AR/VR & Spatial Computing       1.00      1.00      1.00         8
+              Artificial Intelligence       1.00      0.86      0.92        21
+          Bioinformatics & HealthTech       1.00      1.00      1.00         6
+                    Blockchain & Web3       1.00      1.00      1.00        10
+                    CRM / ERP Systems       1.00      1.00      1.00         5
+              ClimateTech & SpaceTech       0.86      1.00      0.92         6
+                      Cloud Computing       1.00      1.00      1.00        10
+                        Cybersecurity       0.93      0.93      0.93        14
+                         Data Science       0.88      0.93      0.90        15
+                   Database & Storage       1.00      0.83      0.91         6
+                         DevOps & SRE       0.82      0.90      0.86        10
+       Digital & Marketing Technology       0.86      1.00      0.92         6
+                E?Commerce Technology       1.00      1.00      1.00         5
+                               EdTech       1.00      1.00      1.00         5
+                     Embedded Systems       1.00      1.00      1.00         7
+             Emerging & Cross?Cutting       0.89      1.00      0.94         8
+                  FinTech & InsurTech       1.00      1.00      1.00         6
+                     Game Development       1.00      0.88      0.93         8
+   IT Support & System Administration       1.00      0.86      0.92         7
+             Internet of Things (IoT)       1.00      1.00      1.00         6
+                  LegalTech & GovTech       1.00      1.00      1.00         5
+                   Mobile Development       1.00      0.92      0.96        12
+                 Networking & Telecom       0.86      1.00      0.92         6
+Performance & Reliability Engineering       1.00      1.00      1.00         5
+                    Quantum Computing       1.00      1.00      1.00         6
+                             Robotics       1.00      1.00      1.00         8
+               UI/UX & Product Design       0.89      1.00      0.94         8
+                      Web Development       1.00      1.00      1.00        14
+
+                             accuracy                           0.96       233
+                            macro avg       0.96      0.97      0.96       233
+                         weighted avg       0.96      0.96      0.96       233
